@@ -1,0 +1,75 @@
+Metadata-Version: 2.4
+Name: peek-dataframe
+Version: 0.1.0
+Summary: A visual DataFrame explorer for notebooks
+Author: ayrna
+License-Expression: MIT
+Project-URL: Homepage, https://github.com/ayrna/peek
+Project-URL: Repository, https://github.com/ayrna/peek
+Keywords: pandas,dataframe,eda,visualization,notebook
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Science/Research
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Scientific/Engineering :: Information Analysis
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.23
+Requires-Dist: pandas>=1.5
+Provides-Extra: normality
+Requires-Dist: scipy>=1.9; extra == "normality"
+Provides-Extra: notebook
+Requires-Dist: ipython>=7; extra == "notebook"
+Provides-Extra: png
+Requires-Dist: playwright>=1.40; extra == "png"
+Provides-Extra: dev
+Requires-Dist: build>=1.2; extra == "dev"
+Requires-Dist: twine>=5; extra == "dev"
+Dynamic: license-file
+
+# peek
+
+`peek` is a visual DataFrame explorer for Python notebooks. It creates a compact HTML summary with grouped variable types and inline SVG distributions.
+
+## Installation
+
+```bash
+pip install peek-dataframe
+```
+
+Optional features:
+
+```bash
+pip install "peek-dataframe[normality]"  # scipy normality tests
+pip install "peek-dataframe[png]"        # PNG export support
+playwright install chromium
+```
+
+## Usage
+
+```python
+import pandas as pd
+from peek import peek
+
+df = pd.read_csv("Iris.csv")
+peek(df, name="Iris", show=True)
+```
+
+Custom themes are also available:
+
+```python
+from peek import peek, create_theme
+
+custom = create_theme("default", header_bg="#123456")
+peek(df, theme=custom)
+```
+
+To save a standalone HTML report:
+
+```python
+peek(df, show=False, save_html="report.html")
+```

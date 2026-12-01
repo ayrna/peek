@@ -1,0 +1,15 @@
+# Ignorar un archivo específico
+
+
+# Ignorar una carpeta entera
+dist/
+
+.*/
+___/
+_not_used/
+__pycache__/
+
+# Keep workflows
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml

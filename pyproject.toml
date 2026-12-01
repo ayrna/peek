@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peek"
+version = "0.0.1"
+authors = [
+    {name = "Francisco Moreno Cano", email = "francisco.moreno@uco.es"}
+]
+description = "Peek data visualization."
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=2.3",
+    "pandas>=2.3",
+    "scipy>=1.16"
+]
+
+[project.urls]
+Source = "https://github.com/ayrna/peek"
+
+[project.optional-dependencies]
+png = ["playwright>=1.40"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}

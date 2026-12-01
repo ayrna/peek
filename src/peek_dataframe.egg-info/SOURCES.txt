@@ -1,0 +1,12 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+src/peek/__init__.py
+src/peek/peek.py
+src/peek/themes.py
+src/peek_dataframe.egg-info/PKG-INFO
+src/peek_dataframe.egg-info/SOURCES.txt
+src/peek_dataframe.egg-info/dependency_links.txt
+src/peek_dataframe.egg-info/requires.txt
+src/peek_dataframe.egg-info/top_level.txt

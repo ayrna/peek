@@ -19,7 +19,7 @@ try:
 except ImportError:
   _scipy_stats = None
 
-from themes import resolve_theme
+from .themes import resolve_theme
 
 __all__ = ["peek"]
 
