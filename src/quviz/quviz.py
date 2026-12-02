@@ -1,8 +1,8 @@
-"""Visual DataFrame explorer: `peek(df)`.
+"""Visual DataFrame explorer: `quviz(df)`.
 
 Generates an exploratory HTML summary (tables grouped by data type + inline SVG
 mini-histograms) with customizable themes. Theme colors are injected as CSS
-variables in the container itself, allowing multiple `peek()` calls with different
+variables in the container itself, allowing multiple `quviz()` calls with different
 themes to coexist in the same notebook without overwriting styles.
 """
 
@@ -21,7 +21,7 @@ except ImportError:
 
 from .themes import resolve_theme
 
-__all__ = ["peek"]
+__all__ = ["quviz"]
 
 # --------------------------------------------------------------------------- #
 # Constants
@@ -816,7 +816,7 @@ def _export_html_to_png(full_html, output_png, scale=2):
 # --------------------------------------------------------------------------- #
 # Public API
 # --------------------------------------------------------------------------- #
-def peek(
+def quviz(
     df,
     name=None,
     target_vars=None,

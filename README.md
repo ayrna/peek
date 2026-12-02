@@ -1,17 +1,17 @@
-# peek
+# quviz
 
-`peek` is a peek data isualization. It creates a compact HTML summary with grouped variable types and PNGs.
+`quviz` is a quick data isualization. It creates a compact HTML summary with grouped variable types and PNGs.
 
 ## Installation
 
 ```bash
-pip install peek
+pip install quviz
 ```
 
 Optional features:
 
 ```bash
-pip install "peek[png]"        # PNG export support
+pip install "quviz[png]"        # PNG export support
 playwright install chromium
 ```
 
@@ -19,10 +19,10 @@ playwright install chromium
 
 ```python
 import pandas as pd
-from peek import peek
+from quviz import quviz
 
 df = pd.read_csv("Iris.csv")
-peek(
+quviz(
     df,
     name="name",
     target_vars=["target"],

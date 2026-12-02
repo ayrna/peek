@@ -1,8 +1,8 @@
 """
-Visual theme definitions for the DataFrame explorer (`vis.py`).
+Visual theme definitions for the DataFrame explorer (`quviz.py`).
 
 Any user can import `THEMES` or create their own dictionary
-(complete or partial using `create_theme`) and pass it to the `theme` parameter of `vis()`.
+(complete or partial using `create_theme`) and pass it to the `theme` parameter of `quviz()`.
 """
 
 from difflib import get_close_matches

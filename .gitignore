@@ -1,5 +1,7 @@
 # Ignorar un archivo específico
-
+show.ipynb
+Titanic.csv
+Iris.csv
 
 # Ignorar una carpeta entera
 dist/

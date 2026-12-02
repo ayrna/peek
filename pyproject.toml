@@ -3,12 +3,12 @@ requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "peek"
+name = "quviz"
 version = "0.0.1"
 authors = [
     {name = "Francisco Moreno Cano", email = "francisco.moreno@uco.es"}
 ]
-description = "Peek data visualization."
+description = "Quick data visualization."
 readme = "README.md"
 requires-python = ">=3.12"
 classifiers = [
@@ -25,7 +25,7 @@ dependencies = [
 ]
 
 [project.urls]
-Source = "https://github.com/ayrna/peek"
+Source = "https://github.com/ayrna/quviz"
 
 [project.optional-dependencies]
 png = ["playwright>=1.40"]
